@@ -1,0 +1,4 @@
+interface:
+  display_name: "CALPHAD Source Researcher"
+  short_description: "Сбор первоисточников и проверка происхождения данных"
+  default_prompt: "Используй $calphad-source-researcher для поиска первичных измерений, загрузки полных текстов и подготовки списка недостающих источников."

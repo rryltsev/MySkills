@@ -1,0 +1,1239 @@
+{
+  "user": "<UMT_USER>",
+  "slurm": "slurm 26.05.5",
+  "directory": "<WORKDIR>/mpi_diagnostics/vasp-cpu-20261212-01",
+  "attempts": [
+    {
+      "run": "admin-verified",
+      "job": "21091487",
+      "last_marker": "2026-12-12T11:21:05Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 31,
+      "nodes": "apollo[25-26]",
+      "accepted": true,
+      "job_script_sha256": "470f20f9be102a1ec7d889fd778023357ac80cde6892592cebb646e0d7e00345",
+      "submission_utc": "2026-12-12T11:20:34.778842Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: tcp"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo26 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 28.57,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "apollo-1x2",
+      "job": "21091447",
+      "last_marker": "2026-12-12T11:07:56Z BATCH_EXIT rc=1",
+      "state": "FAILED",
+      "exit": "1:0",
+      "elapsed_s": 2,
+      "nodes": "apollo17",
+      "job_script_sha256": "91c5ad4df4175b7b7a277bd8be4531c14504838de18be7eca6d325fb53050a01",
+      "submission_utc": "2026-12-12T11:07:48.613321Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [],
+      "transport": [],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo17 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [
+        "MPID_Init(762).......: PMI_Init returned -1"
+      ],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi2.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      }
+    },
+    {
+      "run": "apollo-1x2-pmi",
+      "job": "21091448",
+      "last_marker": "2026-12-12T11:09:11Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 17,
+      "nodes": "apollo17",
+      "accepted": true,
+      "job_script_sha256": "1ff7cb2a1955f4d05b5188b16a0fc9364b7562a03564327d10a603c13c4c1ca7",
+      "submission_utc": "2026-12-12T11:08:54.213716Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo17 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 15.086,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "apollo-1x4",
+      "job": "21091456",
+      "last_marker": "2026-12-12T11:09:54Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 10,
+      "nodes": "apollo25",
+      "accepted": true,
+      "job_script_sha256": "1ff7cb2a1955f4d05b5188b16a0fc9364b7562a03564327d10a603c13c4c1ca7",
+      "submission_utc": "2026-12-12T11:09:34.933477Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=4 sum=10"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 7.719,
+      "NBANDS": 20,
+      "free_energy_eV": -24.62662253,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907592000007107
+    },
+    {
+      "run": "apollo-2x1-pmi",
+      "job": "21091449",
+      "last_marker": "2026-12-12T11:09:23Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 29,
+      "nodes": "apollo[17,31]",
+      "accepted": true,
+      "job_script_sha256": "1ff7cb2a1955f4d05b5188b16a0fc9364b7562a03564327d10a603c13c4c1ca7",
+      "submission_utc": "2026-12-12T11:08:54.385452Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo31 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo17 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 27.414,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "apollo-2x2",
+      "job": "21091455",
+      "last_marker": "2026-12-12T11:10:05Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 21,
+      "nodes": "apollo[25-26]",
+      "accepted": true,
+      "job_script_sha256": "1ff7cb2a1955f4d05b5188b16a0fc9364b7562a03564327d10a603c13c4c1ca7",
+      "submission_utc": "2026-12-12T11:09:34.815098Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=4 sum=10"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo26 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 18.621,
+      "NBANDS": 20,
+      "free_energy_eV": -24.62662253,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907592000007322
+    },
+    {
+      "run": "apollo-legacy-2x1",
+      "job": "21091454",
+      "last_marker": "2026-12-12T11:10:14Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 30,
+      "nodes": "apollo[25-26]",
+      "accepted": true,
+      "job_script_sha256": "1ff7cb2a1955f4d05b5188b16a0fc9364b7562a03564327d10a603c13c4c1ca7",
+      "submission_utc": "2026-12-12T11:09:34.692329Z",
+      "binary": "72b4b5165caeb6721fecffe07f9384f961309b9509f7fa90045e593adbecf317  <SOFTWARE>/vasp.6.3.2/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2017.2.174/linux/mpi/intel64/lib/release_mt/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "shm and tcp data transfer modes"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo26 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "I_MPI_FABRICS": "shm:tcp",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 27.07,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585500000155
+    },
+    {
+      "run": "grace-1x2",
+      "job": "21091462",
+      "last_marker": "2026-12-12T11:12:23Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 19,
+      "nodes": "apollo25",
+      "accepted": true,
+      "job_script_sha256": "d9b26a8e34917c27871e17ec48c162c5305138cac47ce814105a72ba96fb168d",
+      "submission_utc": "2026-12-12T11:12:00.763564Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 11.477,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "grace-2x1",
+      "job": "21091461",
+      "last_marker": "2026-12-12T11:12:36Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 32,
+      "nodes": "apollo[25-26]",
+      "accepted": true,
+      "job_script_sha256": "d9b26a8e34917c27871e17ec48c162c5305138cac47ce814105a72ba96fb168d",
+      "submission_utc": "2026-12-12T11:12:00.613265Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo26 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 24.646,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "oneapi-apollo-1",
+      "job": "21091475",
+      "last_marker": "2026-12-12T11:17:53Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 19,
+      "nodes": "apollo17",
+      "accepted": true,
+      "job_script_sha256": "e9e0a183191d077d3a11afecde9b147e1691f177e03fa63e484866488e2dcfcc",
+      "submission_utc": "2026-12-12T11:17:33.487493Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: tcp"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo17 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 15.714,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "oneapi-apollo-2",
+      "job": "21091476",
+      "last_marker": "2026-12-12T11:18:05Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 31,
+      "nodes": "apollo[17,31]",
+      "accepted": true,
+      "job_script_sha256": "e9e0a183191d077d3a11afecde9b147e1691f177e03fa63e484866488e2dcfcc",
+      "submission_utc": "2026-12-12T11:17:33.653653Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: tcp"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo17 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo31 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 27.711,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "oneapi-scale32-1x16",
+      "job": "21091484",
+      "last_marker": "2026-12-12T11:23:01Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 147,
+      "nodes": "apollo1",
+      "accepted": true,
+      "job_script_sha256": "470f20f9be102a1ec7d889fd778023357ac80cde6892592cebb646e0d7e00345",
+      "submission_utc": "2026-12-12T11:20:34.269974Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=16 sum=136"
+      ],
+      "transport": [
+        "libfabric provider: tcp"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo1 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "8be10d58ebaae0f394effeaec6b95883ed8063d036fd4b0e0007ff2ce3c154ce",
+        "KPOINTS": "b847e4b69c44ccb6191d5520c509c9a80bcfc56f20d8a73cba26b17e6d6563e0",
+        "POSCAR": "b3b29fb30700da97e43dc5b84c1bf0935df68c752e2c0db1c9880b3fe5673b38",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 140.54,
+      "NBANDS": 144,
+      "free_energy_eV": -197.01364062,
+      "atoms": 32,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.29075657001442373
+    },
+    {
+      "run": "oneapi-scale32-1x8",
+      "job": "21091483",
+      "last_marker": "2026-12-12T11:23:00Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 146,
+      "nodes": "apollo17",
+      "accepted": true,
+      "job_script_sha256": "470f20f9be102a1ec7d889fd778023357ac80cde6892592cebb646e0d7e00345",
+      "submission_utc": "2026-12-12T11:20:34.138289Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=8 sum=36"
+      ],
+      "transport": [
+        "libfabric provider: tcp"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo17 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "8be10d58ebaae0f394effeaec6b95883ed8063d036fd4b0e0007ff2ce3c154ce",
+        "KPOINTS": "b847e4b69c44ccb6191d5520c509c9a80bcfc56f20d8a73cba26b17e6d6563e0",
+        "POSCAR": "b3b29fb30700da97e43dc5b84c1bf0935df68c752e2c0db1c9880b3fe5673b38",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 142.845,
+      "NBANDS": 144,
+      "free_energy_eV": -197.01364062,
+      "atoms": 32,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907565700143985
+    },
+    {
+      "run": "oneapi-scale32-2x8",
+      "job": "21091485",
+      "last_marker": "2026-12-12T11:22:14Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 100,
+      "nodes": "apollo[25-26]",
+      "accepted": true,
+      "job_script_sha256": "470f20f9be102a1ec7d889fd778023357ac80cde6892592cebb646e0d7e00345",
+      "submission_utc": "2026-12-12T11:20:34.423837Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=16 sum=136"
+      ],
+      "transport": [
+        "libfabric provider: tcp"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo26 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "8be10d58ebaae0f394effeaec6b95883ed8063d036fd4b0e0007ff2ce3c154ce",
+        "KPOINTS": "b847e4b69c44ccb6191d5520c509c9a80bcfc56f20d8a73cba26b17e6d6563e0",
+        "POSCAR": "b3b29fb30700da97e43dc5b84c1bf0935df68c752e2c0db1c9880b3fe5673b38",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 96.925,
+      "NBANDS": 144,
+      "free_energy_eV": -197.01364062,
+      "atoms": 32,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.29075657001442373
+    },
+    {
+      "run": "oneapi-tesla-2",
+      "job": "21091477",
+      "last_marker": "2026-12-12T11:18:34Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 61,
+      "nodes": "tesla[34,45]",
+      "accepted": true,
+      "job_script_sha256": "e9e0a183191d077d3a11afecde9b147e1691f177e03fa63e484866488e2dcfcc",
+      "submission_utc": "2026-12-12T11:17:33.831682Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: mlx"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "tesla"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 48.883,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "relax4",
+      "job": "21091488",
+      "last_marker": "2026-12-12T11:21:29Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 14,
+      "nodes": "apollo25",
+      "accepted": true,
+      "job_script_sha256": "470f20f9be102a1ec7d889fd778023357ac80cde6892592cebb646e0d7e00345",
+      "submission_utc": "2026-12-12T11:21:06.079151Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=8 sum=36"
+      ],
+      "transport": [
+        "libfabric provider: tcp"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo25 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "86eae099f7b7e08422a1a304120365422386305d0ad6b91791fee6a7f892ce45",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 11.897,
+      "NBANDS": 20,
+      "free_energy_eV": -24.63300375,
+      "atoms": 4,
+      "ionic_steps": 4,
+      "scf_converged_steps": 4,
+      "max_force_norm_eV_A": 0.013959570001217801
+    },
+    {
+      "run": "scale32-1x16",
+      "job": "21091468",
+      "last_marker": "2026-12-12T11:16:41Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 147,
+      "nodes": "apollo1",
+      "accepted": true,
+      "job_script_sha256": "d9b26a8e34917c27871e17ec48c162c5305138cac47ce814105a72ba96fb168d",
+      "submission_utc": "2026-12-12T11:14:07.895639Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=16 sum=136"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo1 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "8be10d58ebaae0f394effeaec6b95883ed8063d036fd4b0e0007ff2ce3c154ce",
+        "KPOINTS": "b847e4b69c44ccb6191d5520c509c9a80bcfc56f20d8a73cba26b17e6d6563e0",
+        "POSCAR": "b3b29fb30700da97e43dc5b84c1bf0935df68c752e2c0db1c9880b3fe5673b38",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 140.334,
+      "NBANDS": 144,
+      "free_energy_eV": -197.01364062,
+      "atoms": 32,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.29075657001442373
+    },
+    {
+      "run": "scale32-1x8",
+      "job": "21091467",
+      "last_marker": "2026-12-12T11:16:44Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 150,
+      "nodes": "apollo17",
+      "accepted": true,
+      "job_script_sha256": "d9b26a8e34917c27871e17ec48c162c5305138cac47ce814105a72ba96fb168d",
+      "submission_utc": "2026-12-12T11:14:07.493230Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=1 ranks=8 sum=36"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo17 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "8be10d58ebaae0f394effeaec6b95883ed8063d036fd4b0e0007ff2ce3c154ce",
+        "KPOINTS": "b847e4b69c44ccb6191d5520c509c9a80bcfc56f20d8a73cba26b17e6d6563e0",
+        "POSCAR": "b3b29fb30700da97e43dc5b84c1bf0935df68c752e2c0db1c9880b3fe5673b38",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 145.748,
+      "NBANDS": 144,
+      "free_energy_eV": -197.01364062,
+      "atoms": 32,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.29075657001442373
+    },
+    {
+      "run": "scale32-2x8",
+      "job": "21091469",
+      "last_marker": "2026-12-12T11:16:23Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 129,
+      "nodes": "apollo[18-19]",
+      "accepted": true,
+      "job_script_sha256": "d9b26a8e34917c27871e17ec48c162c5305138cac47ce814105a72ba96fb168d",
+      "submission_utc": "2026-12-12T11:14:08.048865Z",
+      "binary": "f63df6b84c170da0bbb547edf861452ca19678477092d0d3bd96be31b75f6e41  <SOFTWARE>/vasp.6.6.1_grace/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=16 sum=136"
+      ],
+      "transport": [
+        "libfabric provider: tcp;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "apollo19 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN",
+        "apollo18 /sys/class/infiniband/mlx5_0/ports/1/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "FI_PROVIDER": "tcp",
+        "I_MPI_FABRICS": "shm:ofi",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "apollo"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "8be10d58ebaae0f394effeaec6b95883ed8063d036fd4b0e0007ff2ce3c154ce",
+        "KPOINTS": "b847e4b69c44ccb6191d5520c509c9a80bcfc56f20d8a73cba26b17e6d6563e0",
+        "POSCAR": "b3b29fb30700da97e43dc5b84c1bf0935df68c752e2c0db1c9880b3fe5673b38",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 125.597,
+      "NBANDS": 144,
+      "free_energy_eV": -197.01364062,
+      "atoms": 32,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.29075657001442373
+    },
+    {
+      "run": "tesla-2x1",
+      "job": "21091453",
+      "last_marker": "2026-12-12T11:09:40Z BATCH_EXIT rc=143",
+      "state": "FAILED",
+      "exit": "143:0",
+      "elapsed_s": 6,
+      "nodes": "tesla[34,45]",
+      "job_script_sha256": "1ff7cb2a1955f4d05b5188b16a0fc9364b7562a03564327d10a603c13c4c1ca7",
+      "submission_utc": "2026-12-12T11:09:34.570144Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [],
+      "transport": [
+        "libfabric provider: mlx"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN"
+      ],
+      "mpi_errors": [
+        "MPIDI_OFI_mpi_init_hook(1382): OFI get address vector map failed",
+        "MPIDI_OFI_mpi_init_hook(1382): OFI get address vector map failed)",
+        "[1797073780.701973] [tesla45:1884636:0]          select.c:630  UCX  ERROR   no active messages transport to <no debug data>: self/memory - Destination is unreachable, sysv/memory - Destination is unreachable, posix/memory - Destination is unreachable, cma/memory - no am bcopy",
+        "[1797073780.702082] [tesla34:768980:0]          select.c:630  UCX  ERROR   no active messages transport to <no debug data>: self/memory - Destination is unreachable, sysv/memory - Destination is unreachable, posix/memory - Destination is unreachable, cma/memory - no am bcopy"
+      ],
+      "settings": {
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "tesla"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      }
+    },
+    {
+      "run": "tesla-2x1-system-verbs",
+      "job": "21091471",
+      "last_marker": "2026-12-12T11:14:50Z BATCH_EXIT rc=143",
+      "state": "FAILED",
+      "exit": "143:0",
+      "elapsed_s": 4,
+      "nodes": "tesla[34,45]",
+      "job_script_sha256": "c571ff0b66a882333fd45e6cffb480698461802a1afef2370410479aa6f257ce",
+      "submission_utc": "2026-12-12T11:14:46.748249Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [],
+      "transport": [
+        "libfabric provider: verbs;ofi_rxm"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN"
+      ],
+      "mpi_errors": [
+        "MPIDI_OFI_mpi_init_hook(1060): OFI fi_open domain failed (ofi_init.c:1060:MPIDI_OFI_mpi_init_hook:No data available)",
+        "MPIDI_OFI_mpi_init_hook(1060): OFI fi_open domain failed (ofi_init.c:1060:MPIDI_OFI_mpi_init_hook:No data available))"
+      ],
+      "settings": {
+        "FI_PROVIDER": "verbs",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "tesla"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      }
+    },
+    {
+      "run": "tesla-2x1-verbs",
+      "job": "21091460",
+      "last_marker": "2026-12-12T11:12:04Z BATCH_EXIT rc=143",
+      "state": "FAILED",
+      "exit": "143:0",
+      "elapsed_s": 4,
+      "nodes": "tesla[34,45]",
+      "job_script_sha256": "d9b26a8e34917c27871e17ec48c162c5305138cac47ce814105a72ba96fb168d",
+      "submission_utc": "2026-12-12T11:12:00.459144Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2020.0.166/linux/mpi/intel64/lib/release/libmpi.so.12"
+      ],
+      "mpi_probe": [],
+      "transport": [],
+      "ucx_lanes": [],
+      "port_states": [
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN"
+      ],
+      "mpi_errors": [
+        "MPIDI_OFI_mpi_init_hook(920): OFI addrinfo() failure",
+        "MPIDI_OFI_mpi_init_hook(920): OFI addrinfo() failure)"
+      ],
+      "settings": {
+        "FI_PROVIDER": "verbs",
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "tesla"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      }
+    },
+    {
+      "run": "tesla-legacy-2x1",
+      "job": "21091464",
+      "last_marker": "2026-12-12T11:13:23Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 46,
+      "nodes": "tesla[34,45]",
+      "accepted": true,
+      "job_script_sha256": "d9b26a8e34917c27871e17ec48c162c5305138cac47ce814105a72ba96fb168d",
+      "submission_utc": "2026-12-12T11:12:37.973042Z",
+      "binary": "72b4b5165caeb6721fecffe07f9384f961309b9509f7fa90045e593adbecf317  <SOFTWARE>/vasp.6.3.2/bin/vasp_std",
+      "mpi_library": [
+        "/opt/intel/compilers_and_libraries_2017.2.174/linux/mpi/intel64/lib/release_mt/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "DAPL provider ofa-v2-mlx4_0-1u"
+      ],
+      "ucx_lanes": [],
+      "port_states": [
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "tesla"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 40.652,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    },
+    {
+      "run": "tesla-ucx",
+      "job": "21091486",
+      "last_marker": "2026-12-12T11:21:20Z BATCH_EXIT rc=0",
+      "state": "COMPLETED",
+      "exit": "0:0",
+      "elapsed_s": 46,
+      "nodes": "tesla[34,45]",
+      "accepted": true,
+      "job_script_sha256": "470f20f9be102a1ec7d889fd778023357ac80cde6892592cebb646e0d7e00345",
+      "submission_utc": "2026-12-12T11:20:34.595965Z",
+      "binary": "960a026ea82c4e5df280a6bd992699fb21e45c87758bba4d9066060b50b6ef9e  <SOFTWARE>/vasp.6.6.1/bin/vasp_std",
+      "mpi_library": [
+        "/misc/umt_shared/opt/intel/oneapi/mpi/2021.17/lib/libmpi.so.12"
+      ],
+      "mpi_probe": [
+        "MPI_OK nodes=2 ranks=2 sum=3"
+      ],
+      "transport": [
+        "libfabric provider: mlx"
+      ],
+      "ucx_lanes": [
+        "tag(rc_verbs/mlx4_0:1)  rma(rc_verbs/mlx4_0:1)"
+      ],
+      "port_states": [
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla34 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/1/state 4: ACTIVE",
+        "tesla45 /sys/class/infiniband/mlx4_0/ports/2/state 1: DOWN"
+      ],
+      "mpi_errors": [],
+      "settings": {
+        "I_MPI_PMI_LIBRARY": "/usr/lib64/libpmi.so",
+        "SLURM_JOB_PARTITION": "tesla"
+      },
+      "scientific_inputs_sha256": {
+        "INCAR": "187711152f5363c93069a49b2e267e7a182ee8466d33343ac55967820871b46d",
+        "KPOINTS": "5f641eb28a2fe96469bbdaf7e72dd73ce831bbf3e9fe1a814c92be51df03ce94",
+        "POSCAR": "57345c752f7d07e0fa259969c0c87906e80fe108974575d4d528e230257abe11",
+        "POTCAR": "1dbb183669c65402113b430053bc3e0b2966aae6a4eb45a9c2e2cdf6e4ef6e79"
+      },
+      "vasp_elapsed_s": 40.782,
+      "NBANDS": 18,
+      "free_energy_eV": -24.62662254,
+      "atoms": 4,
+      "ionic_steps": 1,
+      "scf_converged_steps": 1,
+      "max_force_norm_eV_A": 0.2907585400000155
+    }
+  ],
+  "comparisons": [
+    {
+      "reference": "apollo-1x2-pmi",
+      "run": "apollo-2x1-pmi",
+      "reference_nbands": 18,
+      "candidate_nbands": 18,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 0,
+      "max_delta_stress_kbar": 0,
+      "passed": true
+    },
+    {
+      "reference": "apollo-1x2-pmi",
+      "run": "apollo-1x4",
+      "reference_nbands": 18,
+      "candidate_nbands": 20,
+      "delta_F_eV_atom": 2.5000002068509275e-9,
+      "max_delta_force_eV_A": 0.000026299999999999935,
+      "max_delta_stress_kbar": 0.0010717800000001887,
+      "passed": false
+    },
+    {
+      "reference": "apollo-1x4",
+      "run": "apollo-2x2",
+      "reference_nbands": 20,
+      "candidate_nbands": 20,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1.000000000000001e-8,
+      "max_delta_stress_kbar": 1.4000000000000035e-7,
+      "passed": true
+    },
+    {
+      "reference": "grace-1x2",
+      "run": "grace-2x1",
+      "reference_nbands": 18,
+      "candidate_nbands": 18,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 0,
+      "max_delta_stress_kbar": 0,
+      "passed": true
+    },
+    {
+      "reference": "apollo-legacy-2x1",
+      "run": "tesla-legacy-2x1",
+      "reference_nbands": 18,
+      "candidate_nbands": 18,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 9.999999994736442e-9,
+      "max_delta_stress_kbar": 3.70000000415871e-7,
+      "passed": true
+    },
+    {
+      "reference": "oneapi-apollo-1",
+      "run": "oneapi-apollo-2",
+      "reference_nbands": 18,
+      "candidate_nbands": 18,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 0,
+      "max_delta_stress_kbar": 0,
+      "passed": true
+    },
+    {
+      "reference": "oneapi-apollo-1",
+      "run": "oneapi-tesla-2",
+      "reference_nbands": 18,
+      "candidate_nbands": 18,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1e-8,
+      "max_delta_stress_kbar": 2.800000000000007e-7,
+      "passed": true
+    },
+    {
+      "reference": "oneapi-apollo-1",
+      "run": "tesla-ucx",
+      "reference_nbands": 18,
+      "candidate_nbands": 18,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1e-8,
+      "max_delta_stress_kbar": 2.800000000000007e-7,
+      "passed": true
+    },
+    {
+      "reference": "oneapi-apollo-1",
+      "run": "admin-verified",
+      "reference_nbands": 18,
+      "candidate_nbands": 18,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 0,
+      "max_delta_stress_kbar": 0,
+      "passed": true
+    },
+    {
+      "reference": "scale32-1x8",
+      "run": "scale32-1x16",
+      "reference_nbands": 144,
+      "candidate_nbands": 144,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1.000000000000001e-8,
+      "max_delta_stress_kbar": 1.3999999914915406e-7,
+      "passed": true
+    },
+    {
+      "reference": "scale32-1x8",
+      "run": "scale32-2x8",
+      "reference_nbands": 144,
+      "candidate_nbands": 144,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1.0000000001675335e-8,
+      "max_delta_stress_kbar": 1.5e-7,
+      "passed": true
+    },
+    {
+      "reference": "oneapi-scale32-1x8",
+      "run": "oneapi-scale32-1x16",
+      "reference_nbands": 144,
+      "candidate_nbands": 144,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1.0000000000000328e-8,
+      "max_delta_stress_kbar": 2.1e-7,
+      "passed": true
+    },
+    {
+      "reference": "oneapi-scale32-1x8",
+      "run": "oneapi-scale32-2x8",
+      "reference_nbands": 144,
+      "candidate_nbands": 144,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1.000000000000001e-8,
+      "max_delta_stress_kbar": 1.4e-7,
+      "passed": true
+    },
+    {
+      "reference": "scale32-1x8",
+      "run": "oneapi-scale32-1x8",
+      "reference_nbands": 144,
+      "candidate_nbands": 144,
+      "delta_F_eV_atom": 0,
+      "max_delta_force_eV_A": 1.000000000000001e-8,
+      "max_delta_stress_kbar": 1.3999999914915406e-7,
+      "passed": true
+    }
+  ]
+}

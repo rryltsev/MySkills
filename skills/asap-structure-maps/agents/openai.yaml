@@ -1,0 +1,4 @@
+interface:
+  display_name: "ASAP structure maps"
+  short_description: "Map atomistic dataset coverage with SOAP, PCA and UMAP"
+  default_prompt: "Use $asap-structure-maps to map structural coverage of my atomistic dataset and identify poorly represented groups."

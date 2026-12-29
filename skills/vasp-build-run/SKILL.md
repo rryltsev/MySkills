@@ -1,9 +1,11 @@
 ---
 name: vasp-build-run
-description: "Build or activate licensed VASP on UMT, assemble PAW inputs with provenance and validate Slurm DFT calculations."
+description: "Run CPU VASP on UMT Apollo and Tesla with Slurm and Intel MPI. Select the transport and rank layout, diagnose startup, validate DFT results, build licensed VASP and assemble PAW inputs."
 ---
 
 ## User-wide availability and project settings
+
+For CPU VASP on UMT Apollo or Tesla, use the qualified `oneapi` launch profile for VASP 6.6.1. Ask the user to select an available UMT login for each new run or batch unless already specified for that work. Keep that login throughout the batch. Use the selected account's binary, PAW and compute-writable storage. Read the [CPU launch procedure](references/umt-cpu.md) for the runnable bundle, transport settings, rank selection and output checks. Apply these launch settings to existing project workflows while preserving their scientific inputs and restart handling.
 
 Use this skill when the task matches its description in any project. Read and honor the current project's AGENTS.md, scientific brief and existing configuration. Do not carry a previous project's chemistry, software paths, run IDs, allocations or budgets into another project as defaults.
 

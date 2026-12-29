@@ -1,0 +1,4 @@
+interface:
+  display_name: "Разбор научных PDF"
+  short_description: "Извлечение текста, таблиц и формул через MinerU и VLM"
+  default_prompt: "С помощью $article-pdf-extraction извлеки статью в Markdown и структурированные блоки. Если MinerU недоступен, используй встроенное зрение."

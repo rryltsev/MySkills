@@ -1,5 +1,25 @@
 # Откуда взялись навыки и что можно воспроизвести
 
+## Обновление 29 декабря 2026 года
+
+За исходную точку взята [ветка main в версии от 26 ноября](https://github.com/rryltsev/MySkills/tree/e315b94b726cb64772de7d061b209a168e7c4f6c/skills). Сверены два пользовательских каталога навыков и локальные исследовательские проекты Codex. В исходной версии было 16 навыков. В декабре перенесены пять готовых, созданы пять новых и расширен `vasp-build-run`. В [каталоге](catalog.md) теперь 26 разных имён.
+
+| Проект и исходный метод | Что появилось в коллекции | Проверка переноса |
+| --- | --- | --- |
+| Ti–Al–X, карты структур | [asap-structure-maps](../skills/asap-structure-maps/SKILL.md) | Инструкции и метаданные совпали в пользовательской и проектной копиях. Расчёт SOAP и проекции требует отдельного окружения |
+| MetallurgyDB 1.3, разбор статей и сбор источников | [article-pdf-extraction](../skills/article-pdf-extraction/SKILL.md), [calphad-source-researcher](../skills/calphad-source-researcher/SKILL.md) | Сохранены клиент MinerU и три программы реестра. [Искусственные ответы и файлы](../validation/test_sources.py) проверяют возобновление, цепочки цитат и целостность. Доступность внешних API этими тестами не проверяется |
+| MetallurgyDB 1.3, роли извлечения и проверки | [extract-metallurgy](../skills/extract-metallurgy/SKILL.md), [audit-metallurgy](../skills/audit-metallurgy/SKILL.md) | Выделен переносимый формат. [Сверка JSONL](../validation/test_metallurgy.py) работает без базы. Схема и полный валидатор MetallurgyDB остаются в исходном проекте |
+| Ti–Al–X, `selection_benchmark` | [mlip-active-learning](../skills/mlip-active-learning/SKILL.md) | [Проверены оценки и выполнимость квот](../validation/test_mlip_active_learning.py) на малых задачах с полным перебором. Предсказания подаются в готовом виде |
+| ML-Materials, учебный пример Al | [crystal-eos](../skills/crystal-eos/SKILL.md) | [Синтетический BM3](../validation/test_crystal_eos.py) и сопоставление с архивными подгонками трёх методов для Al |
+| CoCrNi, сверка эксперимента и QHA | [thermal-property-audit](../skills/thermal-property-audit/SKILL.md) | [Тесты единиц и границ сетки](../validation/test_thermal_property_audit.py). При переносе сверено 240 точек 10 составов, включая 24 значения табличного фона |
+| Viscosity, `temperature_laws` | [slag-arrhenius](../skills/slag-arrhenius/SKILL.md) | [Заданный наклон и короткие серии](../validation/test_slag_arrhenius.py). Сверены 110 архивных оценок энергии по внутренней и внешней панелям |
+| GFA, `audit_local_composition.py` и `audit_composition_modes.py` | [local-composition-memory](../skills/local-composition-memory/SKILL.md) | [Прямые суммы и шесть раскрасок](../validation/test_local_memory.py). На одной архивной реплике Cu–Zr проверено разложение ковариации для 51 лага |
+| UMT, декабрьский комплект CPU VASP | [vasp-build-run](../skills/vasp-build-run/SKILL.md) | [Сводка 24 исторических попыток](../methods/vasp/umt-cpu/qualification.json) и [автономные тесты](../validation/test_umt_vasp.py). Для обновления коллекции новые задания на кластер не отправлялись |
+
+На другой машине можно воспроизвести автономные проверки командой `python -m unittest discover -s validation` из корня с Python 3.11+ и NumPy. Архивные сверки показывают совпадение с прежними вычислениями и требуют исходных данных. Исследовательские таблицы, PDF статей, реестры, траектории, веса, персональные настройки и лицензированные входы в обновление не включены.
+
+## Исходная инвентаризация
+
 Инвентаризация от 26 ноября 2026 года охватывает видимые на исходной машине пользовательские и проектные навыки, соседние исследовательские проекты, сохранённые комплекты передачи и рабочие каталоги, обнаруженные по локальным метаданным Codex. Найдены 12 каталогов проектов и задач: девять в Documents/ChatGPT, включая сам проект Skills, и три в Documents/Codex. Названия и содержимое личных чатов не требуются для занятий. Облачные чаты, которые отсутствуют в локально доступной истории, этой инвентаризацией не подтверждены.
 
 ## Карта происхождения

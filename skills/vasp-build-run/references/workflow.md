@@ -1,5 +1,7 @@
 # VASP: сборка, PAW, расчёты
 
+Для запуска CPU VASP на Apollo и Tesla используйте [проверенную процедуру запуска](umt-cpu.md).
+
 Исходный рабочий CPU/MPI build: VASP 6.6.1, oneAPI compiler/MKL 2025.3 и MPI 2021.17.
 Прямые shared scripts под `/misc/umt_shared/opt/intel/oneapi/...` в
 `recipes/MLIP-research/scripts/hpc/vasp-env.sh.source` обходили различие Lmod на login/compute.
@@ -15,9 +17,8 @@ sequential MKL и VASP_TARGET_CPU=-xSSE4.2. В исходном build приме
 Исторический ограниченный тест охватывал четыре случая: bulk_AlPAW, H2Ostretch_efor,
 Fe_r2SCAN_ncl_soc, bulk_BN_vdW-DF3-opt1. Это не полный upstream testsuite.
 GPU/HDF5/дополнительные интерфейсы этим build не квалифицированы. Сохраняйте build log,
-toolchain identity, exact sources и все результаты проверок. Пример запуска внутри allocation:
-`source /YOUR/vasp/env.sh`, затем `mpirun -np "$SLURM_NTASKS" vasp_std`.
-Для srun согласуйте PMI/MPI с кластером; пример phonon workflow использовал srun отдельно.
+toolchain identity, exact sources и все результаты проверок. Исторические примеры сборки
+использовали `mpirun`. Для текущего CPU-профиля UMT проверен прямой запуск через `srun`.
 
 PAW: библиотека 64, PBE или LDA, точный вариант по каждому элементу в порядке POSCAR.
 Hash-checking сборщик — `scripts/vasp_potentials.py.source`; установка реестра —

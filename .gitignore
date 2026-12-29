@@ -7,6 +7,11 @@ __pycache__/
 /integration/
 /UMT-K40m-Matbench-*.zip
 /.qa/
+# Local licensed VASP inputs and private run output
+POTCAR
+/methods/vasp/umt-cpu/runs/
 .venv/
 .pytest_cache/
 collection-root.txt
+.myskills-install.json
+.mineru-upload.json

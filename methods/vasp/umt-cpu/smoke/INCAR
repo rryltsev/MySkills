@@ -1,0 +1,15 @@
+SYSTEM = distorted L10 AlTi CPU MPI smoke
+PREC = Accurate
+ENCUT = 400
+EDIFF = 1E-8
+NELM = 100
+ALGO = Normal
+ISMEAR = 0
+SIGMA = 0.10
+NSW = 0
+IBRION = -1
+ISIF = 2
+ISYM = 0
+NCORE = 1
+LWAVE = .FALSE.
+LCHARG = .FALSE.

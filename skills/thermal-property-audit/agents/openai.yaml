@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thermal Property Audit"
+  short_description: "Cross-check thermal data and a QHA heat-capacity baseline"
+  default_prompt: "Use $thermal-property-audit to check conductivity against diffusivity, density and heat capacity and compare Cp with a QHA baseline."

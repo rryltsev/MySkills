@@ -1,0 +1,4 @@
+interface:
+  display_name: "MLIP Active Learning"
+  short_description: "Rank atomistic structures and audit DFT query batches"
+  default_prompt: "Use $mlip-active-learning to select a DFT batch from saved force predictions and check parent diversity."
